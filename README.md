@@ -14,4 +14,12 @@ Finally if a member leaves your team and you have less than 3 members add a new 
 
 ## How to add a change
 
+First make a new branch from an issue and give it a clear name with your name in it like tests-abdulrahman.
+
+Then commit your change with a short message that says what you changed and open a pull request to main.
+
+Finally ask a teammate to review your pull request and after it is approved it can be merged into main.
+
 ## Team
+
+Abdulrahman Alyasin Product Owner Software Developer QA Tester and QA Engineer
